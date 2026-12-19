@@ -56,7 +56,7 @@
     "@types/node": "^26.0.0",
     "oxlint": "^1.76.0",
     "prettier": "^3.8.1",
-    "tsrs": "0.18.0-ts7.1.0-dev.20260929",
+    "tsrs": "7.1.0",
     "typescript": "^7.0.0",
     "vitest": "^5.0.0"
   }
