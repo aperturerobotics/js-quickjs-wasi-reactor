@@ -2,10 +2,10 @@
 // Do not edit manually
 
 /** QuickJS-NG version string */
-export const VERSION = "v0.17.0";
+export const VERSION = "v0.19.0";
 
 /** Source tree the WASM binary was built from, with the patches in patches/ applied */
-export const SOURCE_URL = "https://github.com/quickjs-ng/quickjs/tree/v0.17.0";
+export const SOURCE_URL = "https://github.com/quickjs-ng/quickjs/tree/v0.19.0";
 
 /** wasi-sdk release that built the WASM binary */
 export const WASI_SDK_VERSION = "29";
