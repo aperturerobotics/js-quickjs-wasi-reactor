@@ -30,7 +30,16 @@ jobs:
         with:
           node-version: '25'
           registry-url: 'https://registry.npmjs.org'
-      - run: npm publish --provenance --tag rev
+      - name: Publish to npm
+        run: |
+          # npm refuses to publish a prerelease without a tag, and a plain
+          # install must not pick one up. Other versions become "latest".
+          VERSION="$(node -p "require('./package.json').version")"
+          case "$VERSION" in
+            *-*) NPM_TAG=rev ;;
+            *) NPM_TAG=latest ;;
+          esac
+          npm publish --provenance --tag "$NPM_TAG"
 
   github-release:
     runs-on: ubuntu-latest
